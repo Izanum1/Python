@@ -1,16 +1,16 @@
 # Python
 
-Repositório de estudos de Python, em construção.
+Exercícios de Python do curso Técnico em Desenvolvimento de Sistemas (Proz Educação), organizados por aula.
 
-## Tecnologias
-- Python
+## Estrutura
 
-## Status
-Ainda não há arquivos de código neste repositório. Os exercícios de fundamentos, condicionais e laços de repetição serão adicionados aqui conforme os estudos avançarem.
+- `aula-01/` — primeiro exercício
+- `aula-02/` — laços (`for`, `while`), listas, matrizes, vetores e `match-case`, com 15 exercícios em `aula-02/exercicios/`
+- `aula-03/ponto-extra/` — 15 códigos de ponto extra
+- `aula-04/` — grafos, Dijkstra e Bellman-Ford (a implementar)
+- `prova/` — questões da prova
+- `ponto-extra/` — RPG em Python
 
-## Como executar
-Quando os arquivos forem adicionados, execute um script com:
+## Conteúdos estudados
 
-```bash
-python arquivo.py
-```
+Operadores, variáveis, condições, laços, vetores, matrizes, pilha, fila, árvore e grafos.
